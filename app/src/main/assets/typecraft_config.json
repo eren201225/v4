@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 3,
+  "appName": "My Keyboard",
+  "packageName": "com.typecraft.ime",
+  "themeId": "obsidian-slate",
+  "colors": {
+    "canvasBg": "#12161D",
+    "keyBg": "#232A36",
+    "keyPressedBg": "#374254",
+    "modifierBg": "#1A2029",
+    "keyText": "#F1F5F9",
+    "hintText": "#8A96A8",
+    "accentBg": "#2563EB",
+    "accentText": "#FFFFFF",
+    "toolbarBg": "#0E1218",
+    "borderColor": "#313B4B",
+    "trailColor": "#60A5FA"
+  },
+  "wallpaper": {
+    "presetId": "none",
+    "hasCustomWallpaper": false,
+    "dimPercent": 55,
+    "blurRadius": 0,
+    "fitMode": "crop",
+    "version": 0
+  },
+  "layout": {
+    "keyHeightDp": 42,
+    "keyWidthPercent": 100,
+    "keyRadiusDp": 6,
+    "keyShape": "raised",
+    "horizontalGapDp": 3,
+    "verticalGapDp": 5,
+    "sideMarginDp": 2,
+    "bottomPaddingDp": 6,
+    "numberRowScalePercent": 78,
+    "keyBorderWidthDp": 1,
+    "keyBorderStyle": "solid",
+    "keyOpacityPercent": 96,
+    "keyShadow": true,
+    "keyShadowStrength": 55,
+    "keyShadowOffsetDp": 2,
+    "handedMode": "full",
+    "topNumberMode": "hints",
+    "showNumberRow": false,
+    "numberRowCompact": true,
+    "showToolbar": true,
+    "toolbarHeightDp": 42,
+    "toolbarOpacityPercent": 100,
+    "showSymbolHints": true,
+    "showAllKeyHints": false,
+    "showKeyPopup": true,
+    "keyPressFlash": true,
+    "keyPressScale": true,
+    "showCommaKey": true,
+    "showPeriodKey": true,
+    "showGlobeKey": true,
+    "showEmojiKey": true,
+    "spacebarLabelMode": "hidden",
+    "spacebarGestureMode": "cursor",
+    "longPressMs": 320
+  },
+  "typography": {
+    "keycapFont": "dm-sans",
+    "keyLabelSp": 16,
+    "keyLabelBold": false,
+    "hintLabelSp": 9.5,
+    "hintPosition": "right",
+    "textCaseMode": "smart",
+    "keyLabelShadow": false,
+    "outputTextStyle": "normal",
+    "uppercaseKeys": false
+  },
+  "gestures": {
+    "glideEnabled": true,
+    "showGlideTrail": true,
+    "trailStyle": "glow",
+    "trailWidthDp": 5,
+    "trailOpacityPercent": 90,
+    "trailFadeMs": 420,
+    "autoSpaceAfterGlide": true,
+    "swipeSpacebarCursor": true,
+    "swipeBackspaceDeleteWord": true,
+    "autoCapitalize": true,
+    "doubleSpacePeriod": true
+  },
+  "feedback": {
+    "soundEnabled": true,
+    "soundProfile": "click",
+    "soundVolumePercent": 45,
+    "hapticDurationMs": 12
+  },
+  "languages": {
+    "primaryLanguage": "en",
+    "enabledLanguages": [
+      "en",
+      "hi",
+      "es"
+    ],
+    "autoCorrect": true,
+    "showPredictions": true,
+    "customWords": [
+      {
+        "word": "TypeCraft",
+        "language": "en",
+        "shortcut": null
+      },
+      {
+        "word": "namaste",
+        "language": "hi",
+        "shortcut": "nms"
+      },
+      {
+        "word": "On my way!",
+        "language": "en",
+        "shortcut": "omw"
+      }
+    ]
+  }
+}
